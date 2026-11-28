@@ -1,0 +1,14 @@
+[
+ {
+  "Code": "600519",
+  "Exchange": "SHG",
+  "Name": "Kweichow Moutai Co Ltd",
+  "Type": "Common Stock",
+  "Country": "China",
+  "Currency": "CNY",
+  "ISIN": "CNE0000018R8",
+  "isPrimary": true,
+  "previousClose": 1439,
+  "previousCloseDate": "2026-11-23"
+ }
+]

@@ -1,0 +1,162 @@
+[
+ {
+  "date": "2023-02-10",
+  "declarationDate": "2023-02-02",
+  "recordDate": "2023-02-13",
+  "paymentDate": "2023-02-16",
+  "period": "Quarterly",
+  "value": 0.23,
+  "unadjustedValue": 0.23,
+  "currency": "USD"
+ },
+ {
+  "date": "2023-05-12",
+  "declarationDate": "2023-05-04",
+  "recordDate": "2023-05-15",
+  "paymentDate": "2023-05-18",
+  "period": "Quarterly",
+  "value": 0.24,
+  "unadjustedValue": 0.24,
+  "currency": "USD"
+ },
+ {
+  "date": "2023-08-11",
+  "declarationDate": "2023-08-03",
+  "recordDate": "2023-08-14",
+  "paymentDate": "2023-08-17",
+  "period": "Quarterly",
+  "value": 0.24,
+  "unadjustedValue": 0.24,
+  "currency": "USD"
+ },
+ {
+  "date": "2023-11-10",
+  "declarationDate": "2023-11-02",
+  "recordDate": "2023-11-13",
+  "paymentDate": "2023-11-16",
+  "period": "Quarterly",
+  "value": 0.24,
+  "unadjustedValue": 0.24,
+  "currency": "USD"
+ },
+ {
+  "date": "2024-02-09",
+  "declarationDate": "2024-02-01",
+  "recordDate": "2024-02-12",
+  "paymentDate": "2024-02-15",
+  "period": "Quarterly",
+  "value": 0.24,
+  "unadjustedValue": 0.24,
+  "currency": "USD"
+ },
+ {
+  "date": "2024-05-10",
+  "declarationDate": "2024-05-02",
+  "recordDate": "2024-05-13",
+  "paymentDate": "2024-05-16",
+  "period": "Quarterly",
+  "value": 0.25,
+  "unadjustedValue": 0.25,
+  "currency": "USD"
+ },
+ {
+  "date": "2024-08-12",
+  "declarationDate": "2024-08-01",
+  "recordDate": "2024-08-12",
+  "paymentDate": "2024-08-15",
+  "period": "Quarterly",
+  "value": 0.25,
+  "unadjustedValue": 0.25,
+  "currency": "USD"
+ },
+ {
+  "date": "2024-11-08",
+  "declarationDate": "2024-10-31",
+  "recordDate": "2024-11-11",
+  "paymentDate": "2024-11-14",
+  "period": "Quarterly",
+  "value": 0.25,
+  "unadjustedValue": 0.25,
+  "currency": "USD"
+ },
+ {
+  "date": "2025-02-10",
+  "declarationDate": "2025-01-30",
+  "recordDate": "2025-02-10",
+  "paymentDate": "2025-02-13",
+  "period": "Quarterly",
+  "value": 0.25,
+  "unadjustedValue": 0.25,
+  "currency": "USD"
+ },
+ {
+  "date": "2025-05-12",
+  "declarationDate": "2025-05-01",
+  "recordDate": "2025-05-12",
+  "paymentDate": "2025-05-15",
+  "period": "Quarterly",
+  "value": 0.26,
+  "unadjustedValue": 0.26,
+  "currency": "USD"
+ },
+ {
+  "date": "2025-08-11",
+  "declarationDate": "2025-07-31",
+  "recordDate": "2025-08-11",
+  "paymentDate": "2025-08-14",
+  "period": "Quarterly",
+  "value": 0.26,
+  "unadjustedValue": 0.26,
+  "currency": "USD"
+ },
+ {
+  "date": "2025-11-10",
+  "declarationDate": "2025-10-30",
+  "recordDate": "2025-11-10",
+  "paymentDate": "2025-11-13",
+  "period": "Quarterly",
+  "value": 0.26,
+  "unadjustedValue": 0.26,
+  "currency": "USD"
+ },
+ {
+  "date": "2026-02-09",
+  "declarationDate": "2026-01-29",
+  "recordDate": "2026-02-09",
+  "paymentDate": "2026-02-12",
+  "period": "Quarterly",
+  "value": 0.26,
+  "unadjustedValue": 0.26,
+  "currency": "USD"
+ },
+ {
+  "date": "2026-05-11",
+  "declarationDate": "2026-04-30",
+  "recordDate": "2026-05-11",
+  "paymentDate": "2026-05-14",
+  "period": "Quarterly",
+  "value": 0.27,
+  "unadjustedValue": 0.27,
+  "currency": "USD"
+ },
+ {
+  "date": "2026-08-10",
+  "declarationDate": "2026-07-30",
+  "recordDate": "2026-08-10",
+  "paymentDate": "2026-08-13",
+  "period": "Quarterly",
+  "value": 0.27,
+  "unadjustedValue": 0.27,
+  "currency": "USD"
+ },
+ {
+  "date": "2026-11-12",
+  "declarationDate": "2026-11-02",
+  "recordDate": "2026-11-12",
+  "paymentDate": "2026-11-16",
+  "period": "Quarterly",
+  "value": 0.27,
+  "unadjustedValue": 0.27,
+  "currency": "USD"
+ }
+]

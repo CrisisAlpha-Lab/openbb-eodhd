@@ -1,0 +1,30 @@
+[project]
+name = "openbb-eodhd"
+version = "0.1.0"
+description = "EODHD provider extension for OpenBB Platform — 8 standardized models (share statistics, earnings calendar, financial statements, equity search, dividends, economic calendar). AGPL-3.0-only."
+readme = "README.md"
+license = "AGPL-3.0-only"
+requires-python = ">=3.12"
+dependencies = [
+    "openbb-core>=1.6.0,<3",
+    "aiohttp>=3.9",
+    "pydantic>=2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/CrisisAlpha-Lab/openbb-eodhd"
+
+[project.entry-points."openbb_provider_extension"]
+eodhd = "openbb_eodhd:eodhd_provider"
+
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["openbb_eodhd"]

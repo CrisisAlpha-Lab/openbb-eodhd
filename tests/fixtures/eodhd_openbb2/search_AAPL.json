@@ -1,0 +1,62 @@
+[
+ {
+  "Code": "AAPL",
+  "Exchange": "US",
+  "Name": "Apple Inc.",
+  "Type": "Common Stock",
+  "Country": "USA",
+  "Currency": "USD",
+  "ISIN": "US0378331005",
+  "isPrimary": true,
+  "previousClose": 355.58,
+  "previousCloseDate": "2026-11-25"
+ },
+ {
+  "Code": "AAPL",
+  "Exchange": "TO",
+  "Name": "Apple CDR (CAD Hedged)",
+  "Type": "Common Stock",
+  "Country": "Canada",
+  "Currency": "CAD",
+  "ISIN": "CA03785Y1007",
+  "isPrimary": false,
+  "previousClose": 49.77,
+  "previousCloseDate": "2026-11-25"
+ },
+ {
+  "Code": "AAPL",
+  "Exchange": "NEO",
+  "Name": "Apple CDR (CAD Hedged)",
+  "Type": "Common Stock",
+  "Country": "Canada",
+  "Currency": "CAD",
+  "ISIN": "US0378331005",
+  "isPrimary": false,
+  "previousClose": 49.55,
+  "previousCloseDate": "2026-11-24"
+ },
+ {
+  "Code": "AAPL",
+  "Exchange": "MX",
+  "Name": "Apple Inc",
+  "Type": "Common Stock",
+  "Country": "Mexico",
+  "Currency": "MXN",
+  "ISIN": "US0378331005",
+  "isPrimary": false,
+  "previousClose": 6956.8701,
+  "previousCloseDate": "2026-11-25"
+ },
+ {
+  "Code": "AAPL",
+  "Exchange": "BA",
+  "Name": "Apple Inc DRC",
+  "Type": "Common Stock",
+  "Country": "Argentina",
+  "Currency": "ARS",
+  "ISIN": "US0378331005",
+  "isPrimary": false,
+  "previousClose": 31700,
+  "previousCloseDate": "2026-11-25"
+ }
+]

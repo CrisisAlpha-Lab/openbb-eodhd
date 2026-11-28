@@ -1,0 +1,11 @@
+openbb-eodhd: EODHD provider extension for OpenBB Platform.
+
+This package is an original extension written by CrisisAlpha-Lab (2026-11-12). It subclasses the
+standard models of openbb-core 1.6.x (ShareStatistics, CalendarEarnings, IncomeStatement, BalanceSheet,
+CashFlowStatement, EquitySearch, HistoricalDividends, EconomicCalendar), which are part of OpenBB
+Platform, Copyright (c) 2021-2025 OpenBB Inc., licensed under the GNU Affero General Public
+License v3.0. This package is therefore distributed under the same license: AGPL-3.0-only (see LICENSE;
+the text is taken from the upstream OpenBB v4.7.0 tag, https://github.com/OpenBB-finance/OpenBB).
+
+It talks to the EODHD API (https://eodhd.com) with the operator's own subscription key. No EODHD data
+or credentials are included in this package.
